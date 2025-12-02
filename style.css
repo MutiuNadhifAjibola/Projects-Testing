@@ -1,0 +1,29 @@
+body {
+  background-color: gray;
+}
+
+#countlabel {
+  display: block;
+  font-size: 10em;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+#btncontainer {
+  display: block;
+  text-align: center;
+  padding: 1.5em, 1.5em, 1.5em;
+}
+.btn {
+  font-size: 1.5em;
+  background-color: blue;
+  color: white;
+  border-radius: 5px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande";
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+.btn:hover {
+  background-color: rgba(24, 76, 153, 0.336);
+}
